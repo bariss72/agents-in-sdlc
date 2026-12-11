@@ -20,7 +20,7 @@ lastUpdated: 2026-09-28
 `space-quiz` 세션에서 다음 프롬프트를 보냅니다.
 
 ```plaintext
-Create a space exploration quiz with 10 questions, a progress bar, score counter, and colorful animated feedback (green for correct, red shake for wrong). Show a results screen with emoji reaction at the end. Center in a narrow column. Single index.html, no server/dependencies. Polished, sans-serif, 14–16px body, prefers-color-scheme. Open in the integrated browser.
+탐험 퀴즈를 만듭니다. 질문은 10개로 하고, 진행률 표시줄, 점수 카운터, 정답일 때는 초록색, 오답일 때는 흔들리는 빨간색 애니메이션 피드백을 추가합니다. 마지막에는 이모지 반응이 포함된 결과 화면을 표시합니다. 좁은 열의 가운데에 배치합니다. 서버나 종속성이 없는 단일 index.html 파일로 만듭니다. 세련된 산세리프 글꼴을 사용하고 본문 글자 크기는 14~16px로 설정하며 prefers-color-scheme을 지원합니다. 통합 브라우저에서 엽니다.
 ```
 
 에이전트가 작업을 마치면 여러 문제를 풀어 보고 다음 사항을 확인합니다.
@@ -42,7 +42,7 @@ Create a space exploration quiz with 10 questions, a progress bar, score counter
 3. 다음 프롬프트를 보냅니다.
 
    ```plaintext
-   Make the selected element feel more like a mission-control display. Keep it accessible and preserve the existing light and dark themes.
+   선택한 요소를 임무 관제 화면처럼 보이게 다듬습니다. 접근성을 유지하고 기존의 라이트 및 다크 테마를 보존합니다.
    ```
 
 4. 통합 브라우저가 새로 고쳐지는 모습을 보고 변경 사항을 확인합니다.

@@ -50,7 +50,7 @@ Tailspin Toys에는 데이터베이스를 살펴보는 캔버스가 이미 포�
 5. 필요한 경우 로컬 데이터베이스를 준비하고 기존 캔버스를 변경하지 않은 채 열도록 Copilot에 요청합니다.
 
     ```plaintext
-    Set up the local database if needed, then open the repository's Database Explorer canvas. Do not change any files.
+    필요한 경우 로컬 데이터베이스를 설정한 다음 리포지토리의 Database Explorer 캔버스를 엽니다. 파일은 변경하지 않습니다.
     ```
 
 6. Database Explorer에서 사용 가능한 테이블을 살펴보고 `games`를 선택합니다.
@@ -74,7 +74,7 @@ Tailspin Toys에는 데이터베이스를 살펴보는 캔버스가 이미 포�
 1. 동일한 세션에서 `/create-canvas`를 입력한 다음 만들려는 캔버스를 설명합니다.
 
    ```plaintext
-   Create a Kanban triage canvas for this repo's open issues and save it under .github/extensions/. Highlight the three issues you'd prioritize and explain why, with the rest below. Include summaries and links.
+   이 리포지토리의 열린 이슈를 분류하는 칸반 캔버스를 만들고 .github/extensions/에 저장합니다. 우선순위를 높게 둘 이슈 세 개를 강조하고 이유를 설명한 다음 나머지 이슈를 아래에 표시합니다. 요약과 링크를 포함합니다.
 
    Give each card an "Add to current context" action that adds the issue details without starting work or changing the issue. Make it keyboard-accessible and open it so I can try it.
    ```

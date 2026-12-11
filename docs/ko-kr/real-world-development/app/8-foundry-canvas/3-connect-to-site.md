@@ -41,7 +41,7 @@ Azure 자격 증명에 액세스할 수 있는 코드는 프록시뿐입니다. 
 3. 동일한 Copilot 세션에서 다음을 입력합니다.
 
    ```plaintext
-   Add a local Azure Functions proxy in api for the static Astro site to call my deployed Backer Concierge during development. Use my existing local Azure sign-in, keep credentials and Foundry conversation identifiers out of the browser, return an opaque conversation handle, validate requests, sanitize errors, and add focused tests. Configure the Astro development server so /api requests reach the local Function. Don't create public deployment infrastructure.
+   개발 중 정적 Astro 사이트에서 배포된 Backer Concierge를 호출하도록 api에 로컬 Azure Functions 프록시를 추가합니다. 기존 로컬 Azure 로그인을 사용하고, 자격 증명과 Foundry 대화 식별자가 브라우저에 노출되지 않도록 합니다. 불투명한 대화 핸들을 반환하고, 요청을 검증하고, 오류 메시지를 정리하며, 집중 테스트를 추가합니다. Astro 개발 서버에서 /api 요청이 로컬 Function에 전달되도록 구성합니다. 공개 배포 인프라는 만들지 않습니다.
    ```
 
 4. 생성된 프록시와 집중 테스트를 검토하여 요청 유효성 검사, 민감한 정보를 제거한 오류, 불투명한 대화 핸들, 서버 전용 자격 증명 경계를 확인합니다. Copilot에 집중 테스트를 실행하고 실패한 부분을 수정하도록 요청합니다.
@@ -63,14 +63,14 @@ Azure 자격 증명에 액세스할 수 있는 코드는 프록시뿐입니다. 
 8. Copilot에 사이트 통합을 구현하도록 요청합니다.
 
    ```plaintext
-   Add an accessible Backer Concierge chat widget to the Astro site. Connect it to /api/concierge, preserve the conversation using the returned opaque handle, follow the existing design guidance, support keyboard use, keep Foundry details out of the browser, and add end-to-end tests covering the chat flow, conversation continuity, accessibility, error handling, and grounding boundaries.
+   Astro 사이트에 접근성 있는 Backer Concierge 채팅 위젯을 추가합니다. /api/concierge에 연결하고 반환된 불투명 핸들로 대화를 이어갑니다. 기존 디자인 지침을 따르고 키보드 사용을 지원하며 Foundry 세부 정보가 브라우저에 노출되지 않도록 합니다. 채팅 흐름, 대화 연속성, 접근성, 오류 처리, 근거 데이터 경계를 다루는 엔드투엔드 테스트를 추가합니다.
    ```
 
 9. 다른 터미널에서 Copilot이 제공한 명령으로 Astro 개발 서버를 시작합니다. 사이트와 로컬 Function을 모두 실행 상태로 유지합니다.
 10. Copilot에 엔드투엔드 테스트를 실행하도록 요청합니다.
 
     ```plaintext
-    Run the end-to-end tests for the Backer Concierge widget in the Tailspin Toys site. Verify its core chat flow, conversation continuity, accessibility, error handling, grounding boundaries, and secure use of the local proxy. Report the results and include evidence for any failures.
+    Tailspin Toys 사이트에서 Backer Concierge 위젯의 엔드투엔드 테스트를 실행합니다. 핵심 채팅 흐름, 대화 연속성, 접근성, 오류 처리, 근거 데이터 경계, 로컬 프록시의 안전한 사용을 확인합니다. 결과를 보고하고 실패 항목의 근거를 포함합니다.
     ```
 
 11. 보고서를 검토하고 키보드 사용과 [호스팅 에이전트 승인 검사][agent-checks]의 두 턴 대화를 포함하여 보고된 동작을 브라우저에서 검증합니다. 브라우저 요청이 Foundry로 직접 전송되지 않고 불투명한 핸들과 함께 `/api/concierge`를 거치는지, 응답에 자격 증명이나 내부 Foundry 식별자가 노출되지 않는지 확인합니다. 추천과 누락된 정보에 대한 답변이 카탈로그 범위 안에 머무르는지 확인합니다. 실패한 테스트를 Copilot과 함께 해결하고 필요한 경우 영향을 받는 로컬 서비스를 다시 시작한 다음 테스트를 다시 실행합니다.

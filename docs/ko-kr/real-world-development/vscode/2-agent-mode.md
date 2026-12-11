@@ -55,7 +55,7 @@ Copilot 에이전트 모드는 IDE에서 더 자율적으로 작업하도록 설
    ```bash
    🚀 Tailspin Toys is ready!
       Astro server: http://localhost:4321
-      Press Ctrl-C to stop.
+      중지하려면 Ctrl-C를 누릅니다.
    ```
 
 > [!NOTE]
